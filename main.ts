@@ -4,7 +4,9 @@
 // library and no network request). This program hands it in: it copies
 // game/ and screenshots/ from beside this file to /output and writes
 // /output/dossier.json, the summary the judge reads, with the vendored
-// make.fun library.
+// make.fun library. The screenshots/ folder holds four real renders of the
+// game (1280x720 JPEG, each under 256 KiB): the farmyard run (the cover),
+// the title screen, the kitchen stage, and the caught screen.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
